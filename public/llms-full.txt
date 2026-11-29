@@ -169,7 +169,9 @@
 - [把一次性抓取总结变成可恢复流水线：用 Claude Code 先出草稿，再等人工批准](https://doc.gpt88.cc/docs/blog/content-automation-pipeline/): 用两份固定离线快照和七阶段门禁，把“抓两份源顺手出周报”改写成可恢复、可追溯、默认只产草稿的 Claude Code 内容流水线。
 - [用 CLAUDE.md 管住风格膨胀：把规则放对层，而不是越写越长](https://doc.gpt88.cc/docs/blog/control-style-with-claude-md/): 从一次真实风格失败出发，判断规则该放根 CLAUDE.md、路径作用域 `.claude/rules`，还是确定性检查，并建立添加、验证、修剪的维护循环。
 - [图片转吉卜力风格：先选路线、再写提示词](https://doc.gpt88.cc/docs/blog/convert-image-to-studio-ghibli-style/): 想把照片变成吉卜力风格或吉卜力灵感插画，先判断 ChatGPT、在线滤镜、API、本地流程和原创风格 brief 哪条路线更适合，再处理上传风险、细节保真与可商用表述，附人像、宠物和产品图的提示词写法。
+- [COSS UI 是什么：基于 Base UI 与 Tailwind 的开源组件体系](https://doc.gpt88.cc/docs/blog/coss-ui-base-ui-tailwind-component-library/): 从 COSS UI 官方文档和仓库梳理它与 Cal.com 的关系、primitives/particles/atoms 分层、复制源码的使用方式，以及接入前需要核对的 React 与 Tailwind 约束。
 - [自媒体创作者 Skills 工具链：从选题、生产到发布复盘](https://doc.gpt88.cc/docs/blog/creator-skills-stack-for-independent-creators/): 整理 lumxss 分享的创作者 Skills 清单，按内容生产、趋势与选题、多平台发布、视频剪辑和工具目录分类，并给出从选题到复盘的组合方式与链接核验说明。
+- [Agent 做得越快，越要保留批判性思考：Addy Osmani 的日常检查框架](https://doc.gpt88.cc/docs/blog/critical-thinking-in-agentic-workflows/): 整理 Addy Osmani 关于 Agent 工作时代批判性思考的长文，拆解认知外包、认知交付与认知投降，给出按后果分配委托范围、预先定义验证证据和保留责任归属的工作清单。
 - [大师的 AI 剪辑全流程：从脚本、口播到可编辑成片](https://doc.gpt88.cc/docs/blog/dashi-ai-video-editing-workflow/): 整理大师的 AI 小灶公开的 AI 剪辑工作流，拆解脚本与口播准备、参考图调色、分镜 Skill、配乐音效、开头 30 秒试片、飞书反馈闭环和剪映工程交付。
 - [从 24 个企业 AI 案例看 FDE：如何把客户的痛点变成真正可用的产品](https://doc.gpt88.cc/docs/blog/datawhale-fde-enterprise-ai-delivery/): 结合 Datawhale 24 个企业 AI 落地案例，以及 Palantir 资深 FDE 与 OpenAI FDE 负责人 Colin Jarvis 的访谈，系统拆解企业 AI 的真实需求、FDE 的交付方法、信任建立、工作流设计和产品化路径。
 - [DeepSeek 四天三连击：模型升级、开放搜索与 DeepInfer 开源](https://doc.gpt88.cc/docs/blog/deepseek-four-day-three-moves-1017-search-deepinfer/): 依据快刀青衣的公众号文章，梳理 DeepSeek V4.1 Flash 1017、搜索 API 与推理框架 DeepInfer 三项动作，以及它们对模型能力、信息质量和部署成本的影响。
@@ -213,6 +215,7 @@
 - [Gemini 3 Pro 图片 API 配额限制完全指南：2026 年 Tier 对比、429 错误解决与成本优化](https://doc.gpt88.cc/docs/blog/gemini-3-pro-image-api-quota-limits-zh/): 深度解析 Gemini 3 Pro 图片生成 API 的 RPM/TPM/RPD/IPM 四维配额体系、免费层与 Tier 1-3 的配额对比、429 RESOURCE_EXHAUSTED 的诊断与指数退避重试代码、Tier 升级流程，以及批处理与高并发架构的成本优化方案。
 - [Gemini 3 Pro Image Preview 模型对比与评测：2026 完整指南](https://doc.gpt88.cc/docs/blog/gemini-3-pro-image-preview-comparison-guide/): Gemini 3 Pro Image Preview（Nano Banana Pro）与 Imagen 3、Gemini 2.5 Flash、AuraFlow 的全方位对比评测：架构原理、分辨率与文字渲染能力、价格体系、成本拐点分析以及完整的 API 接入代码，帮助开发者完成图像模型选型。
 - [Nano Banana 2、Pro 和 2 Lite 怎么选：按交付风险分流](https://doc.gpt88.cc/docs/blog/gemini-3-pro-image-vs-gemini-3-1-flash-image/): 用当前官方模型 ID（gemini-3.1-flash-lite-image、gemini-3.1-flash-image、gemini-3-pro-image）与同输入验收卡，在 Nano Banana 2 Lite、Nano Banana 2 和 Pro 之间做可复核选型，按通过验收成本决定是否升档。
+- [Gemini 4 Neon 编程实测视频导读：Antigravity、游戏原型与原生应用](https://doc.gpt88.cc/docs/blog/gemini-4-neon-antigravity-coding-test-video-guide/): 根据 AI超元域公开视频的简介和章节信息，整理其 Gemini 4 Neon 与 GPT-6.2 Astra 编程测试覆盖范围，并提供复核模型对比结论的实用清单。本文不是视频逐字稿。
 - [Gemini 4K 图片 API：当前模型、代码和成本边界](https://doc.gpt88.cc/docs/blog/gemini-4k-image-api-guide-zh/): 介绍 Gemini 4K 图片生成 API 的正确接入方式：gemini-3-pro-image 当前模型 ID、Interactions API 与 response_format 配置、1K/2K/4K 输出档位、Standard 与 Batch/Flex 成本边界，以及项目级配额与 429 排查清单。
 - [照片放大不变脸：先选对路线，再按脸部清单验收](https://doc.gpt88.cc/docs/blog/gemini-4k-image-generation-api/): 照片放大后五官漂移，往往是把插值放大、AI 超分辨率与生成式重绘混为同一件事。本文提供四条路线的选择表、可复现的放大流程与同尺度不变脸验收单，覆盖文件层与身份层两条验收线。
 - [Gemini AI 照片提示词：10 个可复制中文模板与改图验收法](https://doc.gpt88.cc/docs/blog/gemini-ai-photo-prompt-copy-paste/): 10 个可复制、可验收的中文 Gemini AI 照片提示词模板，覆盖人像、局部改图、换背景、商品图、中文海报、多图合成与单变量修复；每条模板都配有替换项、保护项与验收标准，并说明失败后如何一次只改一个变量。
@@ -439,6 +442,7 @@
 - [Jev 为什么不想做聊天机器人：从 System One 到可编程判断层](https://doc.gpt88.cc/docs/blog/jev-system-one-model-interview/): 整理 Frank Wang 玉伯对 TypeSafe 联合创始人 Diogo Almeida 的访谈转述，解释 Jev 为什么从聊天产品转向 System One、可编程模型、工作流评测与软件内置智能。
 - [Jev / System One Model 实测：把语言模型变成软件可直接调用的决策函数](https://doc.gpt88.cc/docs/blog/jev-system-one-model-practical-guide/): 整理 01Coder 对 TypeSafe AI Jev 的视频实测，解释 System One Model、Choice、Score、Boolean、并行评估、概率与置信度，并给出模型路由、内容审核和 LLM 输出校验的工程落地方法。
 - [Jianying Headless：用 Agent Skill 生成、修改并导出可编辑剪映草稿](https://doc.gpt88.cc/docs/blog/jianying-headless-skill/): 基于上游最新验证梳理 Jianying Headless 的剪映草稿工作流、11.6.0 界面导出、Windows FFmpeg MP4、Agent Skill、验收门禁和许可边界。
+- [Claude、GPT 与 Gemini 如何协作：数字生命卡兹克的多模型工作流](https://doc.gpt88.cc/docs/blog/khazix-multi-model-collaboration-workflow/): 整理数字生命卡兹克分享的 Claude、GPT 与 Gemini 协作方式，拆解主协调、独立方案咨询、模块开发、代码审查和浏览器操作的分工，并给出任务粒度与验收建议。
 - [Kimi K3.1 Pro 评测整理：Agent 能力跃升，长上下文与基准分数怎么看](https://doc.gpt88.cc/docs/blog/kimi-k3-1-pro-benchmark-review/): 基于 Moonshot 官方技术博客、Kimi API 价格页与 Artificial Analysis 独立评测，梳理 Kimi K3.1 Pro 的代码、Agent、3D、金融表现、成本和评测边界。
 - [Vibe Coding 项目越做越难维护？用六层工程能力给 AI Coding 加护栏](https://doc.gpt88.cc/docs/blog/kxians-ai-coding-software-engineering-practices/): 整理 Kxians 关于 AI Coding 工程化的长帖，拆解 SDD、TDD、DDD、上下文工程、Workflow/Harness、项目规则与 Skills 的分工，并用可重建性检查知识是否沉淀。
 - [老爷爷 laoyeye Skill：让 AI 按你的处境挑选合适提示语](https://doc.gpt88.cc/docs/blog/laoyeye-prompt-routing-skill-guide/): 卡尔的开源 laoyeye 把思考提示语做成 Agent Skill 路由。本文根据 X 长文和 GitHub 仓库，拆解它的六类场景、路由边界、原文保护机制，以及如何与 GPT88 模型 API 配合。
@@ -494,6 +498,7 @@
 - [Obsidian 备考教资：把教师资格证学习内容做成可展开的知识路线图](https://doc.gpt88.cc/docs/blog/obsidian-teacher-qualification-exam-roadmap/): 整理 Johnny学关于用 Obsidian 备考教师资格证的视频，拆解考试路线、报名材料、Excalidraw 可视化和 Note Refactor 拆分笔记的学习系统。
 - [链上安全信息源清单：从第一条快讯到自己核验资金流](https://doc.gpt88.cc/docs/blog/onchain-security-information-sources/): 整理 Web300fa 分享的链上安全信息源，按快讯、中文数据、地址分析、历史事件和授权自查分类，并给出一套发生安全事件时的核验流程。
 - [用 Open-Science 把论文阅读变成可验证的研究流程](https://doc.gpt88.cc/docs/blog/open-science-ai-paper-reading-workbench-2026-10/): 整理 Sac 对 Open-Science 的视频演示：从解释论文概念、提炼研究结论，到把论文方法用于对照实验，并结合开源仓库说明研究工作台的能力与边界。
+- [本地部署开源 TTS 怎么选：IndexTTS-2、MLX 与 SoulX-Podcast](https://doc.gpt88.cc/docs/blog/open-source-tts-local-deployment-index-tts/): 整理 Aron 厚玉关于本地语音合成的实践分享，核对 MLX 推理框架、IndexTTS-2 模型卡和 SoulX-Podcast 仓库，并说明音质体验、设备要求、许可证与商业使用边界。
 - [OpenAI DevDay 2026：Dots、GPT-6.1 Sol 与面向 Agent 的产品栈](https://doc.gpt88.cc/docs/blog/openai-devday-2026-summary/): 根据数字生命卡兹克的现场长文，梳理 OpenAI DevDay 2026 的个人 Agent、ChatGPT Space、GPT-6.1 Sol、Decisions API、Codex Cloud、Pro 订阅与应用生态更新，并区分官方定位和作者报告。
 - [OpenAI 最新模型 GPT-6 Astra：能力、迁移与 GPT88 API 接入指南](https://doc.gpt88.cc/docs/blog/openai-latest-model-gpt-6-astra/): 根据 OpenAI 官方最新模型指南，整理 GPT-6 Astra 的核心能力、新增工具调用方式、提示词策略、迁移参数、Responses API 接入与 GPT88 使用排障。
 - [OpenClaw 架构导读：沿一条消息看懂 Gateway、Node 与 Channel](https://doc.gpt88.cc/docs/blog/openclaw-architecture-guide/): 从合成消息的完整路径出发，判断 Gateway、Node、Channel、pairing、scope 与远程接入分别在哪一层生效。
