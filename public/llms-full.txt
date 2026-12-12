@@ -248,6 +248,7 @@
 - [GPT-6.2 Sol 与 Astra 现在能不能用：模型核验、灰度接入与评测清单](https://doc.gpt88.cc/docs/blog/gpt-6-2-model-verification-and-evaluation/): 截至 2026-11-12，公开目录尚未给出可复核的 GPT-6.2 Sol 或 Astra 官方模型页。本文说明如何核验两个模型 ID，并用固定任务集评估质量、延迟、成本与稳定性。
 - [GPT-6.2 Sol 与 Astra 怎么选：特点、优势与使用场景](https://doc.gpt88.cc/docs/blog/gpt-6-2-sol-vs-astra-model-selection/): 基于 OpenAI 官方发布与 API 文档，比较 GPT-6.2 Sol 和 GPT-6.2 Astra 的模型定位、能力优势、价格、工具支持与使用场景，并给出默认路由、升级策略和生产评测方法。
 - [GPT-6.2 Sol、Astra 与 Claude Fable 5.2 怎么选：先看可用性，再看真实任务成本](https://doc.gpt88.cc/docs/blog/gpt-6-2-vs-claude-fable-5-2-model-selection/): 对比 GPT-6.2 Sol、Astra 的待核验状态与 Claude Fable 5.2 的官方定位，给出代码、知识工作、工具调用和长任务的选型与复测方法。
+- [GPT-6.3 Astra 实测：用持续模式把《清明上河图》做成 Blender 三维世界](https://doc.gpt88.cc/docs/blog/gpt-6-3-astra-qingming-blender-review/): 整理数字生命卡兹克对 GPT-6.3 Astra 的实测，拆解清明上河图、太空电梯、擎天柱三个案例、持续模式与原生音视频感知，并说明规格、成本、证据边界和复现风险。
 - [GPT-6 Astra 与哥德巴赫猜想：AI 数学突破意味着什么？](https://doc.gpt88.cc/docs/blog/gpt-6-astra-goldbach-conjecture/): 整理李永乐老师关于 GPT-6 Astra、哥德巴赫猜想与刘维尔函数的科普视频，区分视频论断、数学背景和仍需独立验证的研究结论。
 - [GPT-6 Astra 时代的 Skills 与 Prompt 重构指南：少一点脚手架，多一点判断](https://doc.gpt88.cc/docs/blog/gpt-6-astra-skills-prompts-guide/): 整理 Eric Provencher 关于 GPT-6 Astra、Skills、AGENTS.md、决策边界和任务持续性的实践，帮助团队清理过时指令，构建更轻量、更稳定的 Agent 工作流。
 - [GPT-6 与 Intelligent UI：ChatGPT 正在把回答变成可交互界面](https://doc.gpt88.cc/docs/blog/gpt-6-intelligent-ui-chatgpt/): 整理 OpenAI 2026 年 10 月 7 日关于 GPT-6 与 Intelligent UI 的公开消息，解释交互式回答的产品含义、可复用的 UI 输出架构，以及目前仍未公布的模型规格与开放范围。
