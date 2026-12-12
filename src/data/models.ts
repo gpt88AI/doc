@@ -10,7 +10,7 @@
  *   产物会跟随 dist/assets/index-*.js 一起打包，无需 fetch。
  *
  * 主推顺序：
- *   gpt-6.2-astra → gpt-6.2-sol → gpt-6-astra → gpt-6.1-sol → gpt-6-sol → gpt-6-luna → deepseek-v4-1-flash → kimi-k3.1-pro → glm-5.3-flash
+ *   gpt-6.3-astra → gpt-6.2-astra → gpt-6.2-sol → gpt-6-astra → gpt-6.1-sol → gpt-6-sol → gpt-6-luna → deepseek-v4-1-flash → kimi-k3.1-pro → glm-5.3-flash
  *   → gpt-image-2.6 系列 → gpt-image-2.5 系列 → grok-4.6 → gpt-5.6 系列 → claude-opus-5-5 → claude-fable-5 → Claude 4.x 系列
  *   → deepseek-v4-pro → deepseek-v4-flash → qwen3.8-max-preview → kimi-k3 → gemini-3.8-flash → claude-fable-5-1
  *
@@ -116,6 +116,7 @@ export type ModelEntry = {
  * ────────────────────────────────────────────────────────────────── */
 
 export const FEATURED_SLUGS = [
+  'gpt-6-3-astra',
   'gpt-6-2-astra',
   'gpt-6-2-sol',
   'gpt-6-astra',
@@ -168,6 +169,37 @@ type FeaturedDetail = {
 }
 
 const FEATURED_DETAILS: Record<string, FeaturedDetail> = {
+  'gpt-6-3-astra': {
+    provider: 'OpenAI',
+    tagline: 'OpenAI GPT-6.3 Astra：面向编码、视觉设计与专业工作，支持原生音视频理解与持久模式。',
+    capabilities: ['1.05M 上下文', '128K 输出', '原生音视频理解', '持久模式', '编码与视觉设计'],
+    scenarios: ['复杂代码与迁移', '视觉设计与前端', '视频 / 动画制作', '金融与法律分析', '长周期 Agent'],
+    overview: [
+      'OpenAI 于 2026 年 12 月 11 日发布 GPT-6.3 Astra，API 模型 ID 为 gpt-6.3-astra。官方将其定位为当前最强的编码、视觉设计与分析模型，强调从设计概念到可运行软件、遵循项目规范并测试改动的能力。',
+      '开发者模型页列出 1,050,000 tokens 上下文和 128,000 tokens 最大输出，输入支持文本、图像和音频，输出为文本；知识截止日期为 2026 年 5 月 18 日。标准价格为每百万输入 $8、缓存输入 $0.40、输出 $40；输入超过 272,000 tokens 时按长上下文档位计费。',
+      'ChatGPT 与 Codex 侧还提供原生音视频理解和持久模式（persistent mode）。持久模式适合长时间自检、尝试多种方案的任务，但会消耗更多 tokens；API 侧目前为 beta，单请求最长 24 小时。',
+      'GPT88 是否已开放该模型、使用哪条线路、如何计费，必须以当前控制台和 GET /v1/models 返回为准；本页不把 OpenAI 官方价格或产品可用性当作 GPT88 的承诺。',
+    ],
+    whenToUse: [
+      '需要从设计稿或需求直接推进到可运行前端、应用或视觉方案时',
+      '需要处理大型代码迁移、遵循项目规范并自行运行测试时',
+      '需要理解音频、视频中的语音、音乐、环境声、动作和节奏时',
+      '需要视频 / 动画、3D、金融分析或研究报告等长链路产出时',
+      '准备与 GPT-6.2 Astra、Claude Fable 5.2 等模型做固定任务集对比时',
+    ],
+    integrationNotes: [
+      '使用 GPT88 OpenAI 兼容 Base URL，并将请求体 model 设为 gpt-6.3-astra；发送业务流量前先调用 GET /v1/models 确认当前 API Key 可见。',
+      '按纯文本 → 图像 / 音频输入 → streaming → tools → 长上下文 → 持久任务的顺序逐项验证；音频和视频能力在不同产品与接口中的支持范围不同，需要分别确认。',
+      '对持久任务设置最大运行时长、token 预算、检查点和人工停止条件；不要把 24 小时上限当作默认运行时长。',
+    ],
+    caveats: [
+      'OpenAI 官方价格、上下文和模态不等于 GPT88 路由的计费与能力；实际权限、价格、限速和可用性以 GPT88 控制台为准。',
+      '开发者模型页的输入模态列出 text / image / audio；ChatGPT 与 Codex 宣称的音视频理解在 API 中的具体传法与限制，应以当前接口文档和实测为准。',
+      '输入超过 272K tokens 会触发长上下文价格；持久模式消耗更多 tokens，且 API beta 有 24 小时单请求上限。',
+      'OpenAI 发布页的自报基准不是独立复测，也不代表 GPT88 线路表现；上线前用固定任务集做质量、延迟、成本和稳定性验收。',
+      '安全评估将网络安全列为 Critical，生物 / 化学与 AI 自我改进列为 High；高风险用途仍需人工审查。',
+    ],
+  },
   'gpt-6-2-astra': {
     provider: 'OpenAI',
     tagline: 'GPT-6.2 Astra 主推候选：面向高难度技术任务，先确认路由与规格再开展灰度评测。',
@@ -2309,6 +2341,15 @@ type CatalogRow = {
 
 const LOCAL_CATALOG_ROWS: CatalogRow[] = [
   {
+    // 2026-12-11 OpenAI 发布 GPT-6.3 Astra；公开 marketplace snapshot 更新后可移除。
+    canonical_name: 'gpt-6.3-astra',
+    display_name: 'GPT-6.3 Astra',
+    category: 'chat',
+    vendors_count: 1,
+    upstream_samples: ['gpt-6.3-astra'],
+    descriptions_sample: ['OpenAI GPT-6.3 Astra 主推模型，支持 1.05M 上下文与原生音视频理解；GPT88 价格、权限和线路以控制台为准。'],
+  },
+  {
     // 2026-11-12 主推候选补丁：公开目录尚未同步，需以 API Key 实测为准。
     canonical_name: 'gpt-6.2-astra',
     display_name: 'gpt-6.2-astra',
@@ -2644,6 +2685,36 @@ type LocalizedModelDetail = Pick<
 >
 
 const ENGLISH_MODEL_DETAILS: Partial<Record<string, LocalizedModelDetail>> = {
+  'gpt-6-3-astra': {
+    tagline: 'OpenAI GPT-6.3 Astra for coding, visual design, professional work, native audio/video understanding, and persistent tasks.',
+    capabilities: ['1.05M context', '128K max output', 'Native audio/video understanding', 'Persistent mode', 'Coding and visual design'],
+    scenarios: ['Complex coding and migration', 'Visual design and frontend', 'Video and animation', 'Finance and legal analysis', 'Long-running agents'],
+    overview: [
+      'OpenAI released GPT-6.3 Astra on December 11, 2026. The API model ID is gpt-6.3-astra. OpenAI positions it as its strongest model for coding, visual design, and analysis, with an emphasis on moving from design concepts to working software that follows project conventions and tests its changes.',
+      'The developer model page lists a 1,050,000-token context window and 128,000 maximum output tokens. Inputs are text, image, and audio; output is text. The knowledge cutoff is May 18, 2026. Standard pricing is $8 per million input tokens, $0.40 for cached input, and $40 for output; inputs above 272,000 tokens use long-context rates.',
+      'ChatGPT and Codex also expose native audio/video understanding and a persistent mode for long-running, self-checking work. Persistent mode can consume substantially more tokens; the API version is in beta and limited to 24 hours per request.',
+      'GPT88 availability, routing, and billing must be confirmed in the current console and with GET /v1/models. OpenAI pricing and product availability are not a commitment for GPT88 routes.',
+    ],
+    whenToUse: [
+      'Turn a design or requirement into a working frontend, application, or visual concept',
+      'Handle large code migrations while following project conventions and running tests',
+      'Interpret speech, music, background sound, motion, and audio-visual alignment',
+      'Produce video/animation, 3D, financial analysis, or research deliverables over longer runs',
+      'Compare it with GPT-6.2 Astra, Claude Fable 5.2, or an existing production model on fixed tasks',
+    ],
+    integrationNotes: [
+      'Use the GPT88 OpenAI-compatible base URL and set model to gpt-6.3-astra; call GET /v1/models first to confirm access for the current API key.',
+      'Validate plain text, image/audio input, streaming, tools, long context, and persistent tasks separately; audio and video support can differ by product and endpoint.',
+      'Set maximum runtime, token budget, checkpoints, and a human stop condition for persistent jobs; do not treat the 24-hour beta cap as a default runtime.',
+    ],
+    caveats: [
+      'OpenAI pricing, context, and modalities do not determine GPT88 route pricing or capabilities. Confirm permissions, pricing, rate limits, and availability in the GPT88 console.',
+      'The developer model page lists text, image, and audio inputs. How ChatGPT/Codex audio/video understanding maps to API inputs and limits should be verified against current API documentation and tests.',
+      'Inputs above 272K tokens trigger long-context pricing; persistent mode uses more tokens and the API beta caps each request at 24 hours.',
+      'Vendor-reported benchmarks are not an independent reproduction or a guarantee for GPT88 routes. Evaluate quality, latency, cost, and stability on a fixed workload before rollout.',
+      'Safety evaluations classify cybersecurity as Critical and biological/chemical and AI self-improvement as High; high-risk uses still require human review.',
+    ],
+  },
   'gpt-6-astra': {
     tagline: 'GPT88 featured GPT-6 Astra route for complex reasoning, coding agents, and high-value production workflows.',
     capabilities: ['GPT-6 Astra', 'Complex reasoning', 'Code and tool use', 'Structured output', 'Long-running agents'],

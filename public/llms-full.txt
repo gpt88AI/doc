@@ -15,6 +15,7 @@
 
 ## English model API references
 
+- [GPT-6.3 Astra API Docs](https://doc.gpt88.cc/en/models/gpt-6-3-astra/): English API reference for GPT-6.3 Astra. Model ID: gpt-6.3-astra. OpenAI-compatible endpoint: /v1/chat/completions.
 - [gpt-6-astra API Docs](https://doc.gpt88.cc/en/models/gpt-6-astra/): English API reference for gpt-6-astra. Model ID: gpt-6-astra. OpenAI-compatible endpoint: /v1/chat/completions.
 - [gpt-6.1-sol API Docs](https://doc.gpt88.cc/en/models/gpt-6-1-sol/): English API reference for gpt-6.1-sol. Model ID: gpt-6.1-sol. OpenAI-compatible endpoint: /v1/chat/completions.
 - [gpt-6.1-terra API Docs](https://doc.gpt88.cc/en/models/gpt-6-1-terra/): English API reference for gpt-6.1-terra. Model ID: gpt-6.1-terra. OpenAI-compatible endpoint: /v1/chat/completions.
@@ -958,6 +959,7 @@
 - [gpt-6.1-terra](https://doc.gpt88.cc/models/gpt-6-1-terra/): OpenAI gpt-6.1-terra · CHAT 模型，Model ID: gpt-6.1-terra，接口路径: /v1/chat/completions。
 - [gpt-6.2-astra](https://doc.gpt88.cc/models/gpt-6-2-astra/): OpenAI gpt-6.2-astra · CHAT 模型，Model ID: gpt-6.2-astra，接口路径: /v1/chat/completions。
 - [gpt-6.2-sol](https://doc.gpt88.cc/models/gpt-6-2-sol/): OpenAI gpt-6.2-sol · CHAT 模型，Model ID: gpt-6.2-sol，接口路径: /v1/chat/completions。
+- [GPT-6.3 Astra](https://doc.gpt88.cc/models/gpt-6-3-astra/): OpenAI GPT-6.3 Astra · CHAT 模型，Model ID: gpt-6.3-astra，接口路径: /v1/chat/completions。
 - [gpt-6-astra](https://doc.gpt88.cc/models/gpt-6-astra/): OpenAI gpt-6-astra · CHAT 模型，Model ID: gpt-6-astra，接口路径: /v1/chat/completions。
 - [gpt-6-luna](https://doc.gpt88.cc/models/gpt-6-luna/): OpenAI gpt-6-luna · CHAT 模型，Model ID: gpt-6-luna，接口路径: /v1/chat/completions。
 - [gpt-6-sol](https://doc.gpt88.cc/models/gpt-6-sol/): OpenAI gpt-6-sol · CHAT 模型，Model ID: gpt-6-sol，接口路径: /v1/chat/completions。
