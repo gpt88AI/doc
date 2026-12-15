@@ -1,0 +1,1 @@
+import{n as e}from"./ui-CbFzaWYB.js";import{t}from"./SeoIntentPage-BAnf3Yr4.js";var n=e();function r(){return(0,n.jsx)(t,{intent:`first-request-failed`})}export{r as default};
