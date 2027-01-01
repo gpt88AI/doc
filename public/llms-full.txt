@@ -175,6 +175,7 @@
 - [COSS UI 是什么：基于 Base UI 与 Tailwind 的开源组件体系](https://doc.gpt88.cc/docs/blog/coss-ui-base-ui-tailwind-component-library/): 从 COSS UI 官方文档和仓库梳理它与 Cal.com 的关系、primitives/particles/atoms 分层、复制源码的使用方式，以及接入前需要核对的 React 与 Tailwind 约束。
 - [自媒体创作者 Skills 工具链：从选题、生产到发布复盘](https://doc.gpt88.cc/docs/blog/creator-skills-stack-for-independent-creators/): 整理 lumxss 分享的创作者 Skills 清单，按内容生产、趋势与选题、多平台发布、视频剪辑和工具目录分类，并给出从选题到复盘的组合方式与链接核验说明。
 - [Agent 做得越快，越要保留批判性思考：Addy Osmani 的日常检查框架](https://doc.gpt88.cc/docs/blog/critical-thinking-in-agentic-workflows/): 整理 Addy Osmani 关于 Agent 工作时代批判性思考的长文，拆解认知外包、认知交付与认知投降，给出按后果分配委托范围、预先定义验证证据和保留责任归属的工作清单。
+- [内向者如何建立个人品牌：从智识签名到可重复的内容系统](https://doc.gpt88.cc/docs/blog/dan-koe-personal-brand-introvert-content-system/): 根据 Dan Koe 的 X 长文，整理内向者建立个人品牌的方法：不必成为网红，先找到智识签名，建立主题树和内容角度，再用研究、结构与持续发布形成可复用的内容系统。
 - [大师的 AI 剪辑全流程：从脚本、口播到可编辑成片](https://doc.gpt88.cc/docs/blog/dashi-ai-video-editing-workflow/): 整理大师的 AI 小灶公开的 AI 剪辑工作流，拆解脚本与口播准备、参考图调色、分镜 Skill、配乐音效、开头 30 秒试片、飞书反馈闭环和剪映工程交付。
 - [从 24 个企业 AI 案例看 FDE：如何把客户的痛点变成真正可用的产品](https://doc.gpt88.cc/docs/blog/datawhale-fde-enterprise-ai-delivery/): 结合 Datawhale 24 个企业 AI 落地案例，以及 Palantir 资深 FDE 与 OpenAI FDE 负责人 Colin Jarvis 的访谈，系统拆解企业 AI 的真实需求、FDE 的交付方法、信任建立、工作流设计和产品化路径。
 - [DeepSeek 四天三连击：模型升级、开放搜索与 DeepInfer 开源](https://doc.gpt88.cc/docs/blog/deepseek-four-day-three-moves-1017-search-deepinfer/): 依据快刀青衣的公众号文章，梳理 DeepSeek V4.1 Flash 1017、搜索 API 与推理框架 DeepInfer 三项动作，以及它们对模型能力、信息质量和部署成本的影响。
